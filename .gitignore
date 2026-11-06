@@ -1,0 +1,21 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Tests et couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environnements et configurations locales
+.env
+.env.*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
